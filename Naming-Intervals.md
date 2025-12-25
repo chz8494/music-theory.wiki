@@ -30,9 +30,9 @@ Actual Examples:
 
 - It is tremble clef. Ab -> C.
 - Notes distance is 10 steps(Ab as step 1).
-- We move Ab up 7 steps closer to G, it lands on C.
-- From Gb to C there are 4 steps, which means 3 jumps, and assume each one averagely has 2 semitones, there are 6 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then lower Gb has flat so we +1 semitone, it gets 6 semitones in total.
-- Look at chart, 4 steps can only be perfect if it has 5 semitones, 6 semitones makes it Augmented Fourth.
+- We move Ab up 7 jumps(self 0) closer to C, it lands on Ab.
+- From Ab to C there are 3 steps, which means 2 jumps, and assume each one averagely has 2 semitones, there are 4 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then lower Gb has flat so we +1 semitone, it gets 4 semitones in total.
+- Look at chart, 3 steps with 4 semitones makes it Major Third.
 
 3. 
 
