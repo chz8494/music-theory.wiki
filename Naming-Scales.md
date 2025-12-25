@@ -15,3 +15,4 @@ Example:
 * A natural
 * A,B,C#,D,E,F#,G#... so the gaps are W(2),W(2,B-C=1+#=2),H(1),W(2),W(2,E-F=1+#=2),W(2)...
 * Match pattern with (Ionian)WWHWWW
+* It's called A Natural on Ionian.
