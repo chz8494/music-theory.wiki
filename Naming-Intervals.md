@@ -5,7 +5,7 @@ Steps to name an interval
 
 1. First, read the clef so you know the correct note names.
 2. Count how many diatonic distance(letter-name) steps there are between the two notes (including both notes, meaning starting note as step 1).
-3. If the interval is larger than an octave, simplify it by subtracting 7 from the step count. This is equivalent to `Move one of the notes up or down by 7 steps (counting the starting note as step 1) so that the two notes are within one octave`.
+3. If the interval is larger than an octave, simplify it by subtracting 7 from the step count. This is equivalent to `Move one of the notes up or down by 7 steps (counting the starting note as step 0) so that the two notes are within one octave`.
 - For example, 15 steps becomes 8.
 4. Count how many semitones are between the moved note and the other note. We need to actually move it to count.
 - Be careful with B–C and E–F, since there is no sharp between them.
