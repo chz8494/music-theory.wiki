@@ -17,18 +17,19 @@ Actual Examples:
 
 <img width="199" height="268" alt="Screen Shot 2025-12-25 at 3 49 05 PM" src="https://github.com/user-attachments/assets/aba7d512-90bd-4465-917e-1454925c8cff" />
 
-1. It is tremble clef. G -> Cb
-2. Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
-3. We move Cb down 7 steps closer to G, it lands on Db.
-4. From G to Db there are 5 steps, which means 4 jumps, and assume each one averagely has 2 semitones, there are 8 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we -1 semitone, it gets 6 semitones in total.
-5. Look at chart, 5 steps can only be perfect if it has 7 semitones, 6 semitones makes it Diminished Fifth.
+- It is tremble clef. G -> Cb
+- Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
+- We move Cb down 7 steps closer to G, it lands on Db.
+- From G to Db there are 5 steps, which means 4 jumps, and assume each one averagely has 2 semitones, there are 8 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we -1 semitone, it gets 6 semitones in total.
+- Look at chart, 5 steps can only be perfect if it has 7 semitones, 6 semitones makes it Diminished Fifth.
+
 
 2.
 
 <img width="163" height="214" alt="Screen Shot 2025-12-25 at 3 51 11 PM" src="https://github.com/user-attachments/assets/8dc1d49b-cca9-46af-975a-5dcf4636550f" />
 
-1. It is tremble clef. G -> Cb
-2. Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
-3. We move Cb down 7 steps closer to G, it lands on Db.
-4. From G to Db there are 5 steps, which means 4 jumps, and assume each one averagely has 2 semitones, there are 8 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we -1 semitone, it gets 6 semitones in total.
-5. Look at chart, 5 steps can only be perfect if it has 7 semitones, 6 semitones makes it Diminished Fifth.
+- It is tremble clef. G -> Cb
+- Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
+- We move Cb down 7 steps closer to G, it lands on Db.
+- From G to Db there are 5 steps, which means 4 jumps, and assume each one averagely has 2 semitones, there are 8 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we -1 semitone, it gets 6 semitones in total.
+- Look at chart, 5 steps can only be perfect if it has 7 semitones, 6 semitones makes it Diminished Fifth.
