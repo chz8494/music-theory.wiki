@@ -1,0 +1,34 @@
+A friendly image of how to identify intervals:
+<img width="901" height="538" alt="image" src="https://github.com/user-attachments/assets/6f7e1140-5bd3-4db0-8b36-48296d6d0821" />
+
+Steps to name an interval
+
+1. First, read the clef so you know the correct note names.
+2. Count how many diatonic distance(letter-name) steps there are between the two notes (including both notes, meaning starting note as step 1).
+3. If the interval is larger than an octave, simplify it by subtracting 7 from the step count. This is equivalent to `Move one of the notes up or down by 7 steps (counting the starting note as step 1) so that the two notes are within one octave`.
+- For example, 15 steps becomes 8.
+4. Count how many semitones are between the moved note and the other note. We need to actually move it to count.
+- Be careful with B–C and E–F, since there is no sharp between them.
+5. Use the step count to find the interval number, and the semitone count to decide whether it is major, minor, augmented, or diminished.
+
+Actual Examples:
+
+1.
+
+<img width="199" height="268" alt="Screen Shot 2025-12-25 at 3 49 05 PM" src="https://github.com/user-attachments/assets/aba7d512-90bd-4465-917e-1454925c8cff" />
+
+1. It is tremble clef. G -> Cb
+2. Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
+3. We move Cb down 7 steps closer to G, it lands on Db.
+4. From G to Db there are 5 steps, which means 4 jumps, and assume each one averagely has 2 semitones, there are 8 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we -1 semitone, it gets 6 semitones in total.
+5. Look at chart, 5 steps can only be perfect if it has 7 semitones, 6 semitones makes it Diminished Fifth.
+
+2.
+
+<img width="163" height="214" alt="Screen Shot 2025-12-25 at 3 51 11 PM" src="https://github.com/user-attachments/assets/8dc1d49b-cca9-46af-975a-5dcf4636550f" />
+
+1. It is tremble clef. G -> Cb
+2. Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
+3. We move Cb down 7 steps closer to G, it lands on Db.
+4. From G to Db there are 5 steps, which means 4 jumps, and assume each one averagely has 2 semitones, there are 8 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we -1 semitone, it gets 6 semitones in total.
+5. Look at chart, 5 steps can only be perfect if it has 7 semitones, 6 semitones makes it Diminished Fifth.
