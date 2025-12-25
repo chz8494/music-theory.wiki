@@ -5,7 +5,7 @@ Steps to name an interval
 
 1. First, read the clef so you know the correct note names.
 2. Count how many diatonic distance(letter-name) steps there are between the two notes (including both notes, meaning starting note as step 1).
-3. If the interval is larger than an octave, simplify it by subtracting 7 from the step count. This is equivalent to `Move one of the notes up or down by 7 steps (counting the starting note as step 0) so that the two notes are within one octave`.
+3. If the interval is larger than an octave, simplify it by subtracting 7 from the step count. This is equivalent to `Move one of the notes up or down by 7 steps (counting the starting note as step 0) so that the two notes are within one octave`. So Ab after moving 1 octave it becomes another Ab.
 - For example, 15 steps becomes 8.
 4. Count how many semitones are between the moved note and the other note. We need to actually move it to count.
 - Be careful with B–C and E–F, since there is no sharp between them.
@@ -19,7 +19,7 @@ Actual Examples:
 
 - It is tremble clef. G -> Cb.
 - Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
-- We move Cb down 7 steps(self 0) closer to G, it lands on Cb.
+- We move Cb down 7 jumps(self 0) closer to G, it lands on Cb.
 - From G to Db there are 4 steps, which means 3 jumps, and assume each one averagely has 2 semitones, there are 6 semitones, but it crossed B-C, so we Minus 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we Minus 1 semitone, it gets 4 semitones in total.
 - Look at chart, 4 steps can only be perfect if it has 5 semitones, 4 semitones makes it Diminished Fifth.
 
@@ -40,6 +40,6 @@ Actual Examples:
 
 - It is Bass clef. Db -> D.
 - Notes distance is 15 steps(D as step 1).
-- We move D up 7 steps(self 0) closer to Db, it lands on Db.
+- We move D up 7 jumps(self 0) closer to Db, it lands on Db.
 - From Db to Db there are 8 steps, which means 7 jumps, and assume each one averagely has 2 semitones, there are 14 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C and E-F have no sharp, so each only 1 semitone), then upper Db has flat so we -1 semitone, it gets 11 semitones in total.
 - Look at chart, 8 steps can only be perfect if it has 12 semitones, 11 semitones makes it Diminished Octave.
