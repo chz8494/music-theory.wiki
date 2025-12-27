@@ -76,7 +76,9 @@
 <img width="257" height="244" alt="image" src="https://github.com/user-attachments/assets/f090be6e-513e-4d40-973a-4fb01999be0a" />
 
 - It is treble clef. F -> G.
-- We move F up 7 jumps 
+- We move F up 7 jumps(self 0), it lands on F. move G down 7 jumps(self 0), it lands on G.
+- From G to F there are 7 notes, which means 6 jumps, and assume each one averagely has 2 semitones, there are 12 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C has no sharp, so only 1 semitone), it gets 10 semitones in total.
+- Look at chart, 7 notes with 10 semitones makes it Minor Seventh.
 
 
 
