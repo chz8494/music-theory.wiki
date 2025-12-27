@@ -1,7 +1,7 @@
 ## Interval naming table
 <img width="901" height="538" alt="image" src="https://github.com/user-attachments/assets/6f7e1140-5bd3-4db0-8b36-48296d6d0821" />
-
-## Steps to name an interval
+## Simple Interval
+### Steps to name an interval
 
 1. First, read the clef so you know the correct note names.
 2. Count how many diatonic distance(letter-name) steps there are between the two notes (including both notes, meaning starting note as step 1).
@@ -11,8 +11,7 @@
 - Be careful with B–C and E–F, since there is no sharp between them.
 5. Use the step count to find the interval number, and the semitone count to decide whether it is major, minor, augmented, or diminished.
 
-## Interval Examples
-### Simple Interval
+### Interval Examples
 1.
 
 <img width="199" height="268" alt="Screen Shot 2025-12-25 at 3 49 05 PM" src="https://github.com/user-attachments/assets/aba7d512-90bd-4465-917e-1454925c8cff" />
@@ -44,7 +43,16 @@
 - From Db to Db there are 8 steps, which means 7 jumps, and assume each one averagely has 2 semitones, there are 14 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C and E-F have no sharp, so each only 1 semitone), then upper Db has flat so we -1 semitone, it gets 11 semitones in total.
 - Look at chart, 8 steps can only be perfect if it has 12 semitones, 11 semitones makes it Diminished Octave.
 
-### Inversion of Interval
+## Inversion of Interval
+### Steps to name an Inversion interval
+
+1. First, move each note up or down 7 steps(counting the starting note as step 0), This is equivalent to `Move one of the notes up or down by 7 steps (counting the starting note as step 0) so that the two notes are within one octave`. So Ab after moving 1 octave it becomes another Ab.
+2. Count how many diatonic distance(letter-name) steps there are between the two new notes (including both notes, meaning starting note as step 1).
+4. Count how many semitones are between the new notes..
+- Be careful with B–C and E–F, since there is no sharp between them.
+5. Use the step count to find the interval number, and the semitone count to decide whether it is major, minor, augmented, or diminished.
+
+### Inversion of Interval Examples
 1.
 
 <img width="248" height="259" alt="image" src="https://github.com/user-attachments/assets/84fcdad3-1e66-4a57-ba40-8c87864c4519" />
