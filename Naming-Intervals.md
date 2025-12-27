@@ -1,7 +1,7 @@
-A friendly image of how to identify intervals:
+## Interval naming table
 <img width="901" height="538" alt="image" src="https://github.com/user-attachments/assets/6f7e1140-5bd3-4db0-8b36-48296d6d0821" />
 
-Steps to name an interval
+## Steps to name an interval
 
 1. First, read the clef so you know the correct note names.
 2. Count how many diatonic distance(letter-name) steps there are between the two notes (including both notes, meaning starting note as step 1).
@@ -11,8 +11,8 @@ Steps to name an interval
 - Be careful with B–C and E–F, since there is no sharp between them.
 5. Use the step count to find the interval number, and the semitone count to decide whether it is major, minor, augmented, or diminished.
 
-Actual Examples:
-
+## Interval Examples
+### Simple Interval
 1.
 
 <img width="199" height="268" alt="Screen Shot 2025-12-25 at 3 49 05 PM" src="https://github.com/user-attachments/assets/aba7d512-90bd-4465-917e-1454925c8cff" />
