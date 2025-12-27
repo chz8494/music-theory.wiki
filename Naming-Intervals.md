@@ -20,7 +20,7 @@
 - It is tremble clef. G -> Cb.
 - Notes distance is 11 steps(G as step 1), a quick way is to shift up whole clef by 1 line to match G as starting point, then we know right away to its top line of this clef is 9 steps(A), then + 2 more to get C, so total 11.
 - We move Cb down 7 jumps(self 0) closer to G, it lands on Cb.
-- From G to Db there are 4 steps, which means 3 jumps, and assume each one averagely has 2 semitones, there are 6 semitones, but it crossed B-C, so we Minus 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we Minus 1 semitone, it gets 4 semitones in total.
+- From G to Db there are 4 notes, which means 3 jumps, and assume each one averagely has 2 semitones, there are 6 semitones, but it crossed B-C, so we Minus 1 semitone(B-C has no sharp, so only 1 semitone), then upper Db has flat so we Minus 1 semitone, it gets 4 semitones in total.
 - Look at chart, 4 steps can only be perfect if it has 5 semitones, 4 semitones makes it Diminished Fifth.
 
 
@@ -31,7 +31,7 @@
 - It is tremble clef. Ab -> C.
 - Notes distance is 10 steps(Ab as step 1).
 - We move Ab up 7 jumps(self 0) closer to C, it lands on Ab.
-- From Ab to C there are 3 steps, which means 2 jumps, and assume each one averagely has 2 semitones, there are 4 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then lower Gb has flat so we +1 semitone, it gets 4 semitones in total.
+- From Ab to C there are 3 notes, which means 2 jumps, and assume each one averagely has 2 semitones, there are 4 semitones, but it crossed B-C, so we - 1 semitone(B-C has no sharp, so only 1 semitone), then lower Gb has flat so we +1 semitone, it gets 4 semitones in total.
 - Look at chart, 3 steps with 4 semitones makes it Major Third.
 
 3. 
@@ -41,7 +41,7 @@
 - It is Bass clef. Db -> D.
 - Notes distance is 15 steps(D as step 1).
 - We move D up 7 jumps(self 0) closer to Db, it lands on Db.
-- From Db to Db there are 8 steps, which means 7 jumps, and assume each one averagely has 2 semitones, there are 14 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C and E-F have no sharp, so each only 1 semitone), then upper Db has flat so we -1 semitone, it gets 11 semitones in total.
+- From Db to Db there are 8 notes, which means 7 jumps, and assume each one averagely has 2 semitones, there are 14 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C and E-F have no sharp, so each only 1 semitone), then upper Db has flat so we -1 semitone, it gets 11 semitones in total.
 - Look at chart, 8 steps can only be perfect if it has 12 semitones, 11 semitones makes it Diminished Octave.
 
 ## Inversion of Interval
@@ -60,15 +60,22 @@
 
 - It is tremble clef. A# -> B.
 - We move A# up 7 jumps(self 0), it lands on A#. move B down 7 jumps(self 0), it lands on B.
-- From B to A# there are 7 steps, which means 6 jumps, and assume each one averagely has 2 semitones, there are 12 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C has no sharp, so only 1 semitone), then upper A# has sharp so we +1 semitone, it gets 11 semitones in total.
+- From B to A# there are 7 notes, which means 6 jumps, and assume each one averagely has 2 semitones, there are 12 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C has no sharp, so only 1 semitone), then upper A# has sharp so we +1 semitone, it gets 11 semitones in total.
 - Look at chart, 7 steps with 11 semitones makes it Major Seventh.
 
 2.
 
-<img width="256" height="246" alt="image" src="https://github.com/user-attachments/assets/a278ece1-6f7f-4452-b889-2b0befb25ec7" />
+<img width="256" height="246" alt="image" src="https://github.com/user-attachments/assets/a278ece1-6f7f-4452-b889-2b0befb25ec7" /> 
+
+- It is Bass clef. G -> C.
+- We move G up 7 jumps(self 0), it lands on G. move C down 7 jumps(self 0), it lands on C.
+- From G to C there are 5 notes, which means 6 jumps, and assume each one averagely has 2 semitones, there are 12 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C has no sharp, so only 1 semitone), then upper A# has sharp so we +1 semitone, it gets 11 semitones in total.
 
 3.
 <img width="257" height="244" alt="image" src="https://github.com/user-attachments/assets/f090be6e-513e-4d40-973a-4fb01999be0a" />
+
+- It is treble clef. F -> G.
+- We move F up 7 jumps 
 
 
 
