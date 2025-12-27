@@ -48,6 +48,7 @@
 1.
 
 <img width="248" height="259" alt="image" src="https://github.com/user-attachments/assets/84fcdad3-1e66-4a57-ba40-8c87864c4519" />
+
 - It is tremble clef. A# -> B.
 - We move A# up 7 jumps(self 0), it lands on A#. move B down 7 jumps(self 0), it lands on B.
 - From B to A# there are 7 steps, which means 6 jumps, and assume each one averagely has 2 semitones, there are 12 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C has no sharp, so only 1 semitone), then upper A# has sharp so we +1 semitone, it gets 11 semitones in total.
