@@ -43,3 +43,18 @@
 - We move D up 7 jumps(self 0) closer to Db, it lands on Db.
 - From Db to Db there are 8 steps, which means 7 jumps, and assume each one averagely has 2 semitones, there are 14 semitones, but it crossed B-C and E-F, so we - 2 semitone(B-C and E-F have no sharp, so each only 1 semitone), then upper Db has flat so we -1 semitone, it gets 11 semitones in total.
 - Look at chart, 8 steps can only be perfect if it has 12 semitones, 11 semitones makes it Diminished Octave.
+
+Inversion of Interval
+1.
+
+<img width="248" height="259" alt="image" src="https://github.com/user-attachments/assets/84fcdad3-1e66-4a57-ba40-8c87864c4519" />
+
+2.
+
+<img width="256" height="246" alt="image" src="https://github.com/user-attachments/assets/a278ece1-6f7f-4452-b889-2b0befb25ec7" />
+
+3.
+<img width="257" height="244" alt="image" src="https://github.com/user-attachments/assets/f090be6e-513e-4d40-973a-4fb01999be0a" />
+
+
+
