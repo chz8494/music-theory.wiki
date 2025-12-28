@@ -14,7 +14,7 @@ Example:
 
 - C Minor
 - Root is G
-- From C to G, there's 5 steps(C as 1), so we know it's Roman 5.
+- From C to G, there's 5 steps(C as 1), so we know it's the Roman 5.
 - Cluster notes are G, B# and D, therefore it's 4 and 2 semitones in between.
 - 4 is major, 2 is minor, it's major in total.
 - so it's Mm so V.
@@ -25,7 +25,7 @@ Example:
 
 - C Minor
 - Root is D
-- From C to D, there's 2 steps(C as 1), so we know it's Roman 2.
+- From C to D, there's 2 steps(C as 1), so we know it's the Roman 2.
 - Cluster notes are D, F and Ab, therefore it's 3 and 3 semitones in between.
 - 3 is minor, 3 is minor, it's double minor so Diminished in total.
 - it's mm ii˚.
@@ -36,7 +36,7 @@ Example:
 
 - E Minor
 - Root is F#, 
-- From E to F#, there's 2 steps(E as 1), so we know it's Roman 2.
+- From E to F#, there's 2 steps(E as 1), so we know it's the Roman 2.
 - Cluster notes are F#, A and C, therefore it's 4 and 3 semitones in between.
 - 3 is minor, 3 is minor, it's mm so Diminished in total.
 - it's mm ii˚.
