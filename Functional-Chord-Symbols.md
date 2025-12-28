@@ -1,4 +1,4 @@
-We use Roman number to express Functional Chord, the steps are following:
+We use Roman numbers to express Functional Chord, the steps are following:
 1. Read Key
 2. Find root
 3. Count steps from Key to Root Note.
