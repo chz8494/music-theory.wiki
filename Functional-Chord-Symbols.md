@@ -42,6 +42,9 @@ We use Roman numbers to express Functional Chord, the steps are following:
 - it's mm ii˚.
 
 ### Inversion Chords
+Steps to find naming:
+1. Always convert to root position to find root.
+2. The position number besides Roman number can be simplified. Usually 3 and 5 can be omitted, but to distinguish chords from others, the top note need to be kept. 
 
 1.
 
