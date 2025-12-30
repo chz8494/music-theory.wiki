@@ -6,7 +6,7 @@ We use Roman numbers to express Functional Chord, the steps are following:
 5. 4 semitones is considered as major, anything less than 4 is minor.
 6. so MM=Augmented(V+), Mm=Major(V), mM=Minor(v), mm=Diminished(v˚).
 
-### 3 notes chords
+### Regular Chords
 
 1.
 
@@ -41,7 +41,7 @@ We use Roman numbers to express Functional Chord, the steps are following:
 - 3 is minor, 3 is minor, it's mm so Diminished in total.
 - it's mm ii˚.
 
-### 4 Notes Chords
+### Inversion Chords
 
 1.
 
