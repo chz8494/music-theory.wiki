@@ -14,7 +14,7 @@ Example:
 
 - C Minor
 - Root is G
-- From C to G, there's 5 steps(C as 1), so we know it's the Roman 5.
+- From C to G, there's 5 notes(C as 1), so we know it's the Roman 5.
 - Chords are G, B# and D, therefore it's 4 and 2 semitones in between.
 - 4 is major, 2 is minor, it's major in total.
 - so it's Mm so V.
@@ -25,7 +25,7 @@ Example:
 
 - C Minor
 - Root is D
-- From C to D, there's 2 steps(C as 1), so we know it's the Roman 2.
+- From C to D, there's 2 notes(C as 1), so we know it's the Roman 2.
 - Chords are D, F and Ab, therefore it's 3 and 3 semitones in between.
 - 3 is minor, 3 is minor, it's double minor so Diminished in total.
 - it's mm ii˚.
@@ -36,7 +36,29 @@ Example:
 
 - E Minor
 - Root is F#, 
-- From E to F#, there's 2 steps(E as 1), so we know it's the Roman 2.
+- From E to F#, there's 2 notes(E as 1), so we know it's the Roman 2.
 - Chords are F#, A and C, therefore it's 4 and 3 semitones in between.
 - 3 is minor, 3 is minor, it's mm so Diminished in total.
 - it's mm ii˚.
+
+### 4 Notes Chords
+
+1.
+
+<img width="369" height="136" alt="image" src="https://github.com/user-attachments/assets/3ce558dc-f365-4eee-a4de-4be404a10035" />
+
+- F minor or A Major,
+- Root is E,
+- From A to E, there are 5 notes. so we know it's the Roman 5,
+- Without any change, current chords notes are F#, A, D and E. Let's count how many notes in between. it's 3(F# as 1), 5 and 6,
+- It could be V(3)(5)(6), but we usually omit 3 or 5, in this chords, we need to distinguish it from other base chords, the inversion key note need to be explicitly shown, you can see 5 and 6 are remarkable, so the answer is V(5)(6)
+
+2.
+
+<img width="377" height="133" alt="image" src="https://github.com/user-attachments/assets/cfd2e149-c4d3-4aef-8383-e30fde29108a" />
+
+- E Major or C Minor,
+- Root is B,
+- From E to B, there are 5 notes. so we know it's the Roman 5,
+- Without any change, current chords notes are D#, F#, and B. Let's count how many notes in between. it's 3(D# as 1) and 6,
+- It could be V(3)(6), but we usually omit 3 or 5, so the answer would be V(6)
