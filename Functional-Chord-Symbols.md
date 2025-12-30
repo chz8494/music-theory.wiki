@@ -1,3 +1,4 @@
+## Regular Chords
 We use Roman numbers to express Functional Chord, the steps are following:
 1. Read Key
 2. Find root
@@ -6,7 +7,7 @@ We use Roman numbers to express Functional Chord, the steps are following:
 5. 4 semitones is considered as major, anything less than 4 is minor.
 6. so MM=Augmented(V+), Mm=Major(V), mM=Minor(v), mm=Diminished(v˚).
 
-### Regular Chords
+### Examples
 
 1.
 
@@ -41,11 +42,12 @@ We use Roman numbers to express Functional Chord, the steps are following:
 - 3 is minor, 3 is minor, mm is Diminished in total.
 - it's mm ii˚.
 
-### Inversion Chords
+## Inversion Chords
 Steps to find naming:
 1. Always convert to root position to find root.
 2. The position number besides Roman number can be simplified. Usually 3 and 5 can be omitted, but to distinguish chords from others, the top note need to be kept. 
 
+#### Examples
 1.
 
 <img width="369" height="136" alt="image" src="https://github.com/user-attachments/assets/3ce558dc-f365-4eee-a4de-4be404a10035" />
