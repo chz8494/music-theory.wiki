@@ -5,7 +5,7 @@ We use Roman numbers to express Functional Chord, the steps are following:
 3. Count notes from Key to Root Note.
 4. Find semitone numbers between notes in chord.
 5. 4 semitones is considered as major, 3 is minor.
-6. so MM=Augmented(V+), Mm=Major(V), mM=Minor(v), mm=Diminished(v˚).
+6. so MM=Augmented(V+), Mm=Major(V), mM=Minor(v), mm=Diminished(v˚). Read from Root to others
 
 ### Examples
 
